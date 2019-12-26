@@ -1,0 +1,16 @@
+Welcome to the Christine wiki!
+
+Here I'll try to explain the code architecture to you.
+
+* Server
+ 1. view.py
+ 2. app.py
+ 3. file_manager.py
+ 4. database.py
+ 5. spotify.py
+ 6. checker.py
+ 7. converter.py
+ 8. downloader.py
+ 9. player.py
+
+* Client
