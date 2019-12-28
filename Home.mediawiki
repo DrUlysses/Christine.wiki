@@ -4,12 +4,12 @@ Here I'll try to explain the code architecture to you.
 === Server ===
 # view.py <br /> This is the core server paths file its main purpose is to send and receive files.
 # app.py <br /> This is a flask initialization file, also contains logic for the socket methods. Sockets are made for player control.
-# file_manager.py <br /> 
-# database.py <br /> 
-# spotify.py <br /> 
-# checker.py <br /> 
-# converter.py <br /> 
-# downloader.py <br /> 
-# player.py <br /> 
+# file_manager.py <br /> This file contains all the file manipulations.
+# database.py <br /> This file contains all the database logic and database manipulations.
+# spotify.py <br /> This file contains all the spotify hooks and logic
+# checker.py <br /> Misk methods to check files and create/check forms
+# converter.py <br /> Contains converters
+# downloader.py <br /> Contains logic to download files
+# player.py <br /> Bad implementation of the player, because I have not found any lightweight music player in python.
 
 === Client ===
