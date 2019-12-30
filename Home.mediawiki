@@ -1,15 +1,31 @@
 == Welcome to the Christine wiki! ==
-Here I'll try to explain the code architecture to you.
+Here I'll try to explain the code architecture to you. <br />
+The main idea is what I'm trying to keep the program as lightweight and simple as possible.
 
 === Server ===
+It is an entity, which can handle the connections and (in the future) can connect to other servers. <br />
+The server can manage the whole of his library, play songs, has a playlist logic and can work with the requests. <br /><br />
+<u>Current structure:</u>
 # view.py <br /> This is the core server paths file its main purpose is to send and receive files.
-# app.py <br /> This is a flask initialization file, also contains logic for the socket methods. Sockets are made for player control.
+# app.py <br /> This is a flask initialization file that also contains logic for the socket methods. Sockets are made for player control.
 # file_manager.py <br /> This file contains all the file manipulations.
 # database.py <br /> This file contains all the database logic and database manipulations.
-# spotify.py <br /> This file contains all the spotify hooks and logic
-# checker.py <br /> Misk methods to check files and create/check forms
-# converter.py <br /> Contains converters
-# downloader.py <br /> Contains logic to download files
+# spotify.py <br /> This file contains all the Spotify hooks and logic.
+# checker.py <br /> Misk methods to check files and create/check forms.
+# converter.py <br /> Contains converters.
+# downloader.py <br /> Contains logic to download files.
 # player.py <br /> Bad implementation of the player, because I have not found any lightweight music player in python.
 
 === Client ===
+It is an entity, which can only connect to the servers, can't handle connections. <br />
+For now, works only as a simple player, can operate server upon connection. Should be just a player with equalizer, tag redactor and playlist logic. <br /><br />
+<u>Current structure:</u>
+# MainActivity <br /> Operates Main screen and initializes Sockets and Options menu.
+# AddSongActivity <br /> Operates Add Song screen.
+# ManageUnsortedActivity <br /> Operates Manage Unsorted screen.
+# Player <br /> The whole Player logic.
+# ServerPipeline <br /> The whole server connection logic.
+# ServerSocketApplication <br /> Helper class for the sockets (kinda Singleton, just misc class).
+# ArtistsArrayAdapter <br /> Adaper for Artists List on the Main screen.
+# SongsArrayAdapter <br /> Adaper for Songs List on the Main screen.
+# ViewPagerAdapter <br /> Adapter for the Main screen. That fancy shuffle buttons, lists and stuff.
